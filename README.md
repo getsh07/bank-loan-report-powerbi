@@ -22,16 +22,16 @@ An interactive, multi-page **Power BI Bank Loan Report** built on a star schema 
 ## Dashboard Previews
 
 ### 1. Introduction
-![Introduction Page](screenshots/introduction.png)
+![Introduction Page](introduction.png)
 
 ### 2. Summary
-![Summary Page](screenshots/summary.png)
+![Summary Page](summary.png)
 
 ### 3. Overview
-![Overview Page](screenshots/overview.png)
+![Overview Page](overview.png)
 
 ### 4. Details
-![Details Page](screenshots/details.png)
+![Details Page](details.png)
 
 ---
 
