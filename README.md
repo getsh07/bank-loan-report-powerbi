@@ -39,6 +39,7 @@ An interactive, multi-page **Power BI Bank Loan Report** built on a star schema 
 
 * **Data Model:** Star schema with `financial_loan` as the fact table connected to `'Date Table'` via `issue_date`.
 * **Navigation & Theme:** Dark visual theme with `#1F4E78` active navigation button highlighting and page-navigation buttons across all four views (`Introduction`, `Summary`, `Overview`, `Details`).
+* **Key Metrics:** 38.6K Total Loan Applications, $435.8M Total Funded Amount, and $473.1M Total Amount Received (with UK locale date parsing).
 
 ---
 
